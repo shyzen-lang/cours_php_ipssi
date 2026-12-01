@@ -17,8 +17,8 @@ function calculateArea($longueur, $largeur) {
     <h1>Surface des pièces</h1>
 
     <ul>
-        <li>Chambre : <?php echo calculateArea(3, 3); ?>m²</li>
-        <li>Salon : <?php echo calculateArea(5, 4); ?>m²</li>
+        <li>Chambre : <?= calculateArea(3, 3); ?>m²</li>
+        <li>Salon : <?= calculateArea(5, 4); ?>m²</li>
     </ul>
 </body>
 </html>
